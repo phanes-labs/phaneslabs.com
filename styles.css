@@ -177,17 +177,54 @@ main {
   margin-top: 1rem;
 }
 
-.products .card a {
-  display: block;
-  margin-top: 1rem;
-  font-size: 0.92rem;
-}
-
 .company {
   margin-top: 3rem;
 }
 
 /* ---- Support ---- */
+
+.faq {
+  border-bottom: 1px solid var(--border);
+}
+
+.faq summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1rem 0;
+  cursor: pointer;
+  list-style: none;
+  font-weight: 500;
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "";
+  width: 0.5rem;
+  height: 0.5rem;
+  flex-shrink: 0;
+  margin-right: 0.25rem;
+  border-right: 1.5px solid var(--text-secondary);
+  border-bottom: 1.5px solid var(--text-secondary);
+  transform: rotate(45deg);
+}
+
+.faq[open] summary::after {
+  transform: rotate(225deg);
+}
+
+.faq summary:hover {
+  color: #d7dbe6;
+}
+
+.faq p {
+  margin: 0;
+  padding: 0 1.75rem 1.2rem 0;
+}
 
 .legal .lede {
   margin-left: 0;
