@@ -28,45 +28,99 @@
 
   <main>
     <div class="wrap">
-      <h1>Support</h1>
+      <h1>Contact support</h1>
       <p class="lede">
-        Need help with Kratos, Deskwork, or your account? We're a small team
-        and read every message.
+        Get help with Kratos, Deskwork, or a question about Phanes Labs.
+        You don't need an account to contact us.
       </p>
+      <p>We read every message and usually reply within 1–2 business days.</p>
 
-      <h2>Contact us</h2>
-      <p>
-        Email <a href="mailto:info@phaneslabs.com">info@phaneslabs.com</a> and
-        we'll get back to you as soon as we can — usually within 1–2 business
-        days.
-      </p>
-      <p>To help us help you faster, please include:</p>
-      <ul>
-        <li>The product you're using (Kratos or Deskwork)</li>
-        <li>What you were doing and what you expected to happen</li>
-        <li>Your device and app version</li>
-        <li>Screenshots, if relevant</li>
-      </ul>
+      <h2>Tell us what you need</h2>
+      <p id="email-help">Fill in the details below to prepare an email to
+        <a href="mailto:info@phaneslabs.com">info@phaneslabs.com</a>.
+        Your mail app will open a draft for you to review and send.</p>
+      <form id="support-form" aria-describedby="email-help" hidden>
+        <label for="product">Product</label>
+        <select id="product" name="product">
+          <option value="General enquiry">General enquiry</option>
+          <option value="Kratos">Kratos</option>
+          <option value="Deskwork">Deskwork</option>
+        </select>
 
-      <h2>Common questions</h2>
-      <h3>Does Kratos work offline?</h3>
-      <p>
-        Yes. Kratos is local-first — your training data is stored on your
-        device and everything core works without an internet connection.
-      </p>
-      <h3>How do I manage or cancel a subscription?</h3>
-      <p>
-        Subscriptions are handled by the app store you installed the app
-        from. On iOS, open Settings → your name → Subscriptions; on Android,
-        open Google Play → Payments &amp; subscriptions. Refunds also go
-        through the respective store.
-      </p>
-      <h3>How do I delete my account and data?</h3>
-      <p>
-        Email us from the address on your account and we'll delete your
-        account and any server-side data. Data stored locally on your device
-        is removed when you delete the app.
-      </p>
+        <label for="topic">What can we help with?</label>
+        <select id="topic" name="topic">
+          <option>Using a product</option>
+          <option>Report a problem</option>
+          <option>Account access</option>
+          <option>Privacy or data deletion</option>
+          <option>Product availability</option>
+          <option>Something else</option>
+        </select>
+
+        <label for="device">Device and app version <span>(optional)</span></label>
+        <input id="device" name="device" type="text" maxlength="120"
+          placeholder="For example: iPhone, iOS version, Kratos version" />
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="6" required maxlength="1200"
+          aria-describedby="message-help"
+          placeholder="What were you trying to do? What happened, and what did you expect?"></textarea>
+        <p class="field-help" id="message-help">Up to 1,200 characters. You can
+          add more detail and attach screenshots in your email app. Please leave
+          out passwords, payment details, and sensitive personal information.</p>
+
+        <div class="support-actions">
+          <button class="btn primary" type="submit">Open email draft</button>
+          <button class="btn outline" type="button" id="copy-message">Copy email text</button>
+        </div>
+        <p id="email-status" role="status" aria-live="polite"></p>
+        <div id="manual-copy" hidden>
+          <label for="email-text">Email text</label>
+          <textarea id="email-text" rows="8" readonly></textarea>
+        </div>
+      </form>
+      <noscript><p>Email <a href="mailto:info@phaneslabs.com">info@phaneslabs.com</a>
+        with the product name, a description of your question, and your device
+        and app version. You can attach screenshots to your email.</p></noscript>
+      <p class="field-help">No mail app configured? Copy the email text and
+        paste it into a message to info@phaneslabs.com in your webmail.
+        This page does not submit or store your message. We receive it only
+        when you send the email. See our <a href="/privacy">privacy policy</a>.</p>
+
+      <h2>Help with Kratos</h2>
+      <h3>Can I track workouts without an internet connection?</h3>
+      <p>Core workout planning and logging work offline, with training data
+        stored on your device. Features that contact a server need an internet
+        connection. If something isn't working, tell us which screen or feature
+        you're using.</p>
+      <h3>A workout or training record looks wrong. What should I send?</h3>
+      <p>Include your app version, the screen you were on, and the steps that
+        led to the issue. Avoid uninstalling the app while we investigate:
+        training data stored only on your device could be lost.</p>
+
+      <h2>Help with Deskwork</h2>
+      <h3>I can't access my workspace. What should I do?</h3>
+      <p>Tell us the browser you're using and any error message you see.
+        For account questions, email from the address associated with your
+        account if possible. Never send us your password or sign-in codes.</p>
+      <h3>An assistant response or file operation failed.</h3>
+      <p>Describe what you asked the assistant to do, when the problem happened,
+        and the error shown. Share only the relevant details; you don't need to
+        send private files or a full conversation to start a support request.</p>
+
+      <h2>Account, privacy, and other questions</h2>
+      <h3>How do I request access to or deletion of my data?</h3>
+      <p>Select “Privacy or data deletion” above and tell us which product your
+        request concerns. If you have an account, send the email from its
+        associated address so we can verify the request. We'll help distinguish
+        account data from data stored only on your device.</p>
+      <h3>How can I find out whether a product is available?</h3>
+      <p>Select the product and “Product availability” above. Tell us which
+        device or platform you use, and we'll explain the current options.</p>
+      <h3>Who handles support?</h3>
+      <p>Phanes Labs handles support for both products. Our
+        <a href="/imprint">company details</a> include our business address,
+        registration information, and telephone number.</p>
     </div>
   </main>
 
@@ -81,5 +135,6 @@
       </span>
     </div>
   </footer>
+  <script src="/support.js" defer></script>
 </body>
 </html>

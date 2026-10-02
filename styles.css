@@ -173,6 +173,94 @@ main {
   color: var(--text-secondary);
 }
 
+.products .card p + p {
+  margin-top: 1rem;
+}
+
+.products .card a {
+  display: block;
+  margin-top: 1rem;
+  font-size: 0.92rem;
+}
+
+.company {
+  margin-top: 3rem;
+}
+
+/* ---- Support ---- */
+
+.legal .lede {
+  margin-left: 0;
+}
+
+#support-form {
+  margin: 1.8rem 0;
+}
+
+#support-form label {
+  display: block;
+  margin: 1.25rem 0 0.4rem;
+  font-weight: 500;
+}
+
+#support-form label span,
+.field-help {
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  font-weight: 400;
+}
+
+#support-form input,
+#support-form select,
+#support-form textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  padding: 0.8rem;
+  border: 1px solid var(--border-hover);
+  border-radius: 8px;
+  background: var(--bg);
+  color: var(--text);
+  font: inherit;
+  color-scheme: dark;
+}
+
+#support-form textarea {
+  resize: vertical;
+}
+
+#support-form ::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+.support-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.5rem;
+}
+
+button.btn {
+  font-family: inherit;
+  cursor: pointer;
+}
+
+:focus-visible {
+  outline: 2px solid #ffffff;
+  outline-offset: 4px;
+}
+
+#email-status:empty {
+  display: none;
+}
+
+@media (max-width: 380px) {
+  header.site .wrap {
+    flex-wrap: wrap;
+  }
+}
+
 .hero {
   text-align: center;
   display: flex;
