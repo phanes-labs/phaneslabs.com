@@ -25,8 +25,8 @@ Product links can preselect a product using `?product=Kratos` or `?product=Deskw
 a page can set a default with `data-product` on the form, as `/kratos/support` does.
 
 `/kratos` shows screenshots from `kratos/screenshots/` (`today.png`,
-`workout.png`, `library.png`, `progress.png`, `coach.png`), portrait
-1290×2796. Each phone frame shows an empty placeholder until its file exists.
+`workout.png`, `library.png`, `progress.png`, `coach.png`): portrait phone
+screenshots at the 1080×2424 aspect ratio of the frame.
 
 ## Development
 

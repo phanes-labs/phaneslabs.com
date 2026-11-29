@@ -493,11 +493,10 @@ li {
   font-size: 0.88rem;
 }
 
-/* Frame for a 1290x2796 portrait screenshot. The placeholder notch and
-   gradient stay visible until the screenshot file exists. */
+/* Frame for a 1080x2424 portrait phone screenshot. */
 .phone {
   position: relative;
-  aspect-ratio: 1290 / 2796;
+  aspect-ratio: 1080 / 2424;
   border: 1px solid var(--border-hover);
   border-radius: 1.6rem;
   padding: 0.3rem;
