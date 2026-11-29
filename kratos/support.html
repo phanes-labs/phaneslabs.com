@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" class="legal">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kratos Support — Phanes Labs</title>
+  <meta name="description" content="Get help with the Kratos strength-training app from Phanes Labs." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" />
+  <link rel="stylesheet" href="/styles.css" />
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+</head>
+<body class="legal">
+  <header class="site">
+    <div class="wrap">
+      <a class="brand" href="/">
+        <img src="/logo.png" alt="" width="28" height="28" />
+        Phanes Labs
+      </a>
+      <nav class="site">
+        <a href="/kratos">Kratos</a>
+        <a href="/kratos/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <h1>Kratos support</h1>
+      <p class="lede">
+        Get help with the Kratos app, your account, or your data.
+        You don't need to be signed in to contact us.
+      </p>
+      <p>We read every message and usually reply within 1–2 business days.</p>
+
+      <h2>Tell us what you need</h2>
+      <p id="email-help">Fill in the details below to prepare an email to
+        <a href="mailto:info@phaneslabs.com">info@phaneslabs.com</a>.
+        Your mail app will open a draft for you to review and send.</p>
+      <form id="support-form" data-product="Kratos" aria-describedby="email-help" hidden>
+        <label for="product">Product</label>
+        <select id="product" name="product">
+          <option value="General enquiry">General enquiry</option>
+          <option value="Kratos">Kratos</option>
+          <option value="Deskwork">Deskwork</option>
+        </select>
+
+        <label for="topic">What can we help with?</label>
+        <select id="topic" name="topic">
+          <option>Using a product</option>
+          <option>Report a problem</option>
+          <option>Account access</option>
+          <option>Privacy or data deletion</option>
+          <option>Product availability</option>
+          <option>Something else</option>
+        </select>
+
+        <label for="device">Device and app version <span>(optional)</span></label>
+        <input id="device" name="device" type="text" maxlength="120"
+          placeholder="For example: iPhone, iOS version, Kratos version" />
+
+        <label for="message">Your message</label>
+        <textarea id="message" name="message" rows="6" required maxlength="1200"
+          aria-describedby="message-help"
+          placeholder="What were you trying to do? What happened, and what did you expect?"></textarea>
+        <p class="field-help" id="message-help">Up to 1,200 characters. You can
+          add more detail and attach screenshots in your email app. Please leave
+          out passwords, payment details, and sensitive personal information.</p>
+
+        <div class="support-actions">
+          <button class="btn primary" type="submit">Open email draft</button>
+          <button class="btn outline" type="button" id="copy-message">Copy email text</button>
+        </div>
+        <p id="email-status" role="status" aria-live="polite"></p>
+        <div id="manual-copy" hidden>
+          <label for="email-text">Email text</label>
+          <textarea id="email-text" rows="8" readonly></textarea>
+        </div>
+      </form>
+      <noscript><p>Email <a href="mailto:info@phaneslabs.com">info@phaneslabs.com</a>
+        with "Kratos" in the subject, a description of your question, and your
+        device and app version. You can attach screenshots to your email.</p></noscript>
+      <p class="field-help">No mail app configured? Copy the email text and
+        paste it into a message to info@phaneslabs.com in your webmail.
+        This page does not submit or store your message. We receive it only
+        when you send the email. See the <a href="/kratos/privacy">Kratos privacy policy</a>.</p>
+
+      <h2>Using Kratos</h2>
+      <details class="faq" name="support-faq">
+        <summary>Can I train without an internet connection?</summary>
+        <p>Yes. Your training data is stored on your phone, and planning,
+        logging, the rest timer, and the movement library work fully offline.
+        Signing in, cloud sync, and the coach need a connection.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>How does Kratos decide my next weights and reps?</summary>
+        <p>After each set you rate how many reps you had left in reserve.
+        Kratos uses those ratings to set your next targets, and schedules
+        deload weeks within your program.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>Why is a movement missing from my list?</summary>
+        <p>Movement lists are filtered to the equipment of the gym you're
+        training at. Check the gym's equipment, switch gym, or add a custom
+        movement.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>A workout or training record looks wrong. What should I send?</summary>
+        <p>Include your app version, the screen you were on, and the steps that
+        led to the issue. Avoid uninstalling the app while we investigate:
+        training data stored only on your device could be lost.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>How do I get access to the AI coach?</summary>
+        <p>The coach is invite-only for now. Select “Product availability”
+        above if you'd like to be considered.</p>
+      </details>
+
+      <h2>Account and privacy</h2>
+      <details class="faq" name="support-faq">
+        <summary>I can't sign in. What should I do?</summary>
+        <p>Tell us whether you use email and password or Google, and any
+        error message you see. Email us from the address associated with
+        your account if possible. Never send us your password.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>How do I delete my account and data?</summary>
+        <p>In the app, go to Settings → Account → Delete account. If you can't
+        access the app, see <a href="/kratos/delete-account">how to delete your
+        Kratos account</a>.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>How do I request a copy of my data?</summary>
+        <p>Select “Privacy or data deletion” above and send the email from the
+        address associated with your account so we can verify the request.
+        We'll help distinguish server-side data from data stored only on your
+        phone.</p>
+      </details>
+      <details class="faq" name="support-faq">
+        <summary>Who handles support?</summary>
+        <p>Phanes Labs UG (haftungsbeschränkt) develops Kratos and handles its
+        support. Our <a href="/imprint">company details</a> include our business
+        address, registration information, and telephone number.</p>
+      </details>
+    </div>
+  </main>
+
+  <footer class="site">
+    <div class="wrap">
+      <span>&copy; 2026 Phanes Labs UG (haftungsbeschränkt) · Berlin, Germany</span>
+      <span>
+        <a href="/kratos/privacy">Privacy</a> &nbsp;·&nbsp;
+        <a href="/kratos/terms">Terms</a> &nbsp;·&nbsp;
+        <a href="/kratos/delete-account">Delete account</a> &nbsp;·&nbsp;
+        <a href="/kratos/support">Support</a> &nbsp;·&nbsp;
+        <a href="/imprint">Imprint</a>
+      </span>
+    </div>
+  </footer>
+  <script src="/support.js" defer></script>
+</body>
+</html>

@@ -444,6 +444,106 @@ li {
   margin: 0.35rem 0;
 }
 
+/* ---- Kratos product page ---- */
+
+.product-hero {
+  min-height: 0;
+  padding: 6rem 0 3rem;
+}
+
+.wrap.wide {
+  max-width: 64rem;
+}
+
+.btn.soon {
+  cursor: default;
+  color: var(--text-secondary);
+}
+
+.btn.soon:hover {
+  border-color: var(--border);
+  background: transparent;
+}
+
+.btn.soon span {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+.phones {
+  display: flex;
+  gap: 1.25rem;
+  margin: 0;
+  padding: 0.5rem 0.25rem 1rem;
+  list-style: none;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.phones li {
+  flex: 1 0 10.5rem;
+  max-width: 12rem;
+  margin: 0 auto;
+  scroll-snap-align: center;
+  text-align: center;
+}
+
+.phones p {
+  margin: 0.8rem 0 0;
+  font-size: 0.88rem;
+}
+
+/* Frame for a 1290x2796 portrait screenshot. The placeholder notch and
+   gradient stay visible until the screenshot file exists. */
+.phone {
+  position: relative;
+  aspect-ratio: 1290 / 2796;
+  border: 1px solid var(--border-hover);
+  border-radius: 1.6rem;
+  padding: 0.3rem;
+  background: linear-gradient(180deg, rgba(37, 42, 60, 0.55) 0%, rgba(30, 34, 49, 0.2) 100%);
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.04);
+}
+
+.phone::before {
+  content: "";
+  position: absolute;
+  top: 0.75rem;
+  left: 50%;
+  width: 28%;
+  height: 0.55rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  transform: translateX(-50%);
+}
+
+.phone .screen {
+  position: relative;
+  height: 100%;
+  border-radius: 1.3rem;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center top;
+}
+
+.shot-today { background-image: url("/kratos/screenshots/today.png"); }
+.shot-workout { background-image: url("/kratos/screenshots/workout.png"); }
+.shot-library { background-image: url("/kratos/screenshots/library.png"); }
+.shot-progress { background-image: url("/kratos/screenshots/progress.png"); }
+.shot-coach { background-image: url("/kratos/screenshots/coach.png"); }
+
+.product-note {
+  margin-top: 1.6rem;
+  text-align: center;
+  font-size: 0.92rem;
+}
+
+.card .more {
+  display: inline-block;
+  margin-top: 1rem;
+  font-size: 0.92rem;
+}
+
 /* ---- Footer ---- */
 
 footer.site {

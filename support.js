@@ -2,7 +2,7 @@ const form = document.querySelector("#support-form");
 const status = document.querySelector("#email-status");
 const fallback = document.querySelector("#manual-copy");
 const emailText = document.querySelector("#email-text");
-const product = new URLSearchParams(window.location.search).get("product");
+const product = new URLSearchParams(window.location.search).get("product") ?? form.dataset.product;
 
 if (["Kratos", "Deskwork"].includes(product)) {
   form.elements.product.value = product;
