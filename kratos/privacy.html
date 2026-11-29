@@ -69,10 +69,19 @@
           servers, standard technical data such as your IP address, device
           type, and app version is processed as technically necessary to
           deliver the request securely.</li>
+        <li><strong>Crash and error reports:</strong> if the app crashes or
+          hits an error, it sends a report to Google Firebase Crashlytics: the
+          error and where in the app it occurred, device model, operating
+          system and app version, free memory and storage, whether the device
+          is rooted or jailbroken, the time, a random installation identifier,
+          and your Kratos account ID. Reports never include your email, name,
+          or training data.</li>
       </ul>
       <p>
         Kratos contains no advertising and no analytics or tracking SDKs, and
-        does not track you across other apps or websites.
+        does not track you across other apps or websites. The only
+        third-party SDK in the app that sends data is Firebase Crashlytics,
+        for crash reports.
       </p>
 
       <h2>The AI Coach</h2>
@@ -94,6 +103,7 @@
         <li>To store, sync, and restore your training data where your account has cloud sync or backup</li>
         <li>To provide the AI coach, if you use it</li>
         <li>To respond to support inquiries</li>
+        <li>To diagnose and fix crashes and errors in the app</li>
         <li>To detect, prevent, and address technical issues and abuse</li>
         <li>To comply with legal obligations</li>
       </ul>
@@ -111,7 +121,9 @@
         your explicit consent (Art. 9(2)(a) GDPR), which you can withdraw at
         any time by deleting that data or your account. Technical data is
         processed based on our legitimate interest in operating the app
-        securely (Art. 6(1)(f) GDPR).
+        securely (Art. 6(1)(f) GDPR). Crash reports are processed based on our
+        legitimate interest in keeping the app stable and secure (Art. 6(1)(f)
+        GDPR).
       </p>
 
       <h2>Disclosure of Your Information</h2>
@@ -119,7 +131,8 @@
       <ul>
         <li><strong>Service providers</strong> bound by data processing
           agreements: hosting and database providers (servers, database,
-          storage, and backups), Google (sign-in with Google), OpenAI (coach
+          storage, and backups), Google (sign-in with Google, and Firebase
+          Crashlytics for crash and error reports), OpenAI (coach
           replies), and Expo (delivery of app updates, which involves
           technical data such as your IP address and app version);</li>
         <li><strong>App stores</strong>: Apple and Google distribute the app
@@ -144,6 +157,8 @@
         under Settings → Account → Delete account, which deletes your account
         and its server-side data, including synced training data and coach
         conversations. Copies in routine backups are removed within 30 days.
+        Crash reports are kept by Firebase Crashlytics for 90 days and then
+        deleted.
         Data stored on your device is removed when you delete your account or
         uninstall the app. See
         <a href="/kratos/delete-account">how to delete your Kratos account</a>,
